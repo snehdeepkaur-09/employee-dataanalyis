@@ -44,7 +44,7 @@ The aim is to help HR teams identify employees at risk of leaving, so they can t
 
 - The model predicts **stayers better than leavers**  
 - Recall for leavers = **57%** → the model misses many employees who actually leave  
-- **Business Insight:** For HR, missing real leavers is critical, so the model needs improvement  
+- **Business Insight:** For HR, missing real leavers is critical, so the model needs improvement
 
 ---
 
