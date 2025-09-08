@@ -1,7 +1,7 @@
 # Will Employees Stay or Leave?
 
 📌 **Overview**  
-This project analysis an **Employee dataset from Kaggle** to predict whether an employee will **leave or stay** using **Logistic Regression**.  
+This project analyse an **Employee dataset from Kaggle** to predict whether an employee will **leave or stay** using **Logistic Regression**.  
 The aim is to help HR teams identify employees at risk of leaving, so they can take early action.
 
 ---
